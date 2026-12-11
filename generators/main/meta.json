@@ -69,5 +69,9 @@
   {
     "repo": "https://raw.githubusercontent.com/MeowZWR/DragAndDropTexturing/cn/repo.json",
     "plugins": [ "DragAndDropTexturing" ]
+  },
+  {
+    "repo": "https://raw.githubusercontent.com/MeowZWR/MogDub/main/repo.json",
+    "plugins": [ "MogDub" ]
   }
 ]
